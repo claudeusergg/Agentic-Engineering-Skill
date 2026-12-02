@@ -54,6 +54,10 @@ Some of Matt's skills can only be started by you, not by the agent (`/to-spec`, 
 - `references/phases.md`: what to do in each step, plus fallbacks for when the plugin isn't installed.
 - `references/templates.md`: templates for `STATUS.md`, `intent.md`, `review.md` and `CLAUDE.md`.
 
+## License
+
+[MIT](LICENSE). Matt Pocock's skills, which this skill runs on, are a separate project with their own license.
+
 ## How it was tested
 
 The skill was run end to end on a small waitlist API: all six steps, four tickets, per-ticket and whole-feature reviews, and a retro. The test found nine problems in the skill itself, which are fixed in this version. In the project, the tests caught two real bugs before any user would have hit them: a request that crashed the server, and a leaked owner list when no token was configured.
